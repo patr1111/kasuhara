@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カスタマーハラスメント防止対策推進事業 企業向け奨励金申請支援 | ハイブリッド経営サポート</title>
+  <meta name="description" content="カスタマーハラスメント防止対策推進事業の企業向け奨励金申請を専門家がサポート。着手金無料・成功報酬制。中小企業診断士による安心のサポート体制。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {}
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen bg-white">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="flex items-center justify-between h-16">
+        <!-- ロゴ -->
+        <div class="text-xl font-bold text-gray-900">
+          ハイブリッド経営サポート
+        </div>
+
+        <!-- デスクトップナビゲーション -->
+        <nav class="hidden lg:flex items-center space-x-8">
+          <a href="#target" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors duration-200">対象者</a>
+          <a href="#harassment" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors duration-200">カスハラとは</a>
+          <a href="#grant" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors duration-200">奨励金について</a>
+          <a href="#strength" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors duration-200">当社の強み</a>
+          <a href="#faq" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors duration-200">よくある質問</a>
+          <a href="https://docs.google.com/forms/d/1TzZUX6HJYhx-uEhWegU5jxJQVLuRQg94HFYPoZbT7CE/viewform?edit_requested=true#responses" class="flex items-center space-x-2 px-4 py-2 bg-gray-900 text-white text-sm font-medium rounded-md hover:bg-gray-800 transition-colors duration-200">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>お問い合わせ</span>
+          </a>
+        </nav>
+
+        <!-- モバイルメニューボタン -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-gray-600 hover:text-gray-900 transition-colors duration-200" aria-label="メニューを開く">
+          <svg id="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg id="close-icon" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- モバイルメニュー -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <nav class="flex flex-col space-y-3">
+          <a href="#target" onclick="closeMobileMenu()" class="text-base font-medium text-gray-700 hover:text-gray-900 py-2 transition-colors duration-200">対象者</a>
+          <a href="#harassment" onclick="closeMobileMenu()" class="text-base font-medium text-gray-700 hover:text-gray-900 py-2 transition-colors duration-200">カスハラとは</a>
+          <a href="#grant" onclick="closeMobileMenu()" class="text-base font-medium text-gray-700 hover:text-gray-900 py-2 transition-colors duration-200">奨励金について</a>
+          <a href="#strength" onclick="closeMobileMenu()" class="text-base font-medium text-gray-700 hover:text-gray-900 py-2 transition-colors duration-200">当社の強み</a>
+          <a href="#faq" onclick="closeMobileMenu()" class="text-base font-medium text-gray-700 hover:text-gray-900 py-2 transition-colors duration-200">よくある質問</a>
+          <a href="https://docs.google.com/forms/d/1TzZUX6HJYhx-uEhWegU5jxJQVLuRQg94HFYPoZbT7CE/viewform?edit_requested=true#responses" onclick="closeMobileMenu()" class="flex items-center space-x-2 px-4 py-3 bg-gray-900 text-white text-base font-medium rounded-md hover:bg-gray-800 transition-colors duration-200 w-fit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>お問い合わせ</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center bg-white pt-16">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-[80vh]">
+        <!-- 左カラム - テキストコンテンツ -->
+        <div class="order-2 lg:order-1">
+          <!-- メインヘッドライン -->
+          <h1 class="text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+            カスタマーハラスメント防止対策推進事業
+            <br />
+            <span class="text-xl lg:text-2xl xl:text-2xl font-normal text-gray-600">
+              企業向け奨励金申請支援
+            </span>
+          </h1>
+
+<!-- 特徴ポイント -->
+<div class="space-y-3 mb-8">
+<div class="flex items-center space-x-3">
+<svg class="w-5 h-5 text-green-600 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+<polyline points="22,4 12,14.01 9,11.01"/>
+</svg>
+<span class="text-gray-700">着手金無料・成功報酬制</span>
+</div>
+<div class="flex items-center space-x-3">
+<svg class="w-5 h-5 text-green-600 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+<polyline points="22,4 12,14.01 9,11.01"/>
+</svg>
+<span class="text-gray-700">
+補助金支援の専門家集団がサポート
+</span>
+</div>
+<div class="flex items-center space-x-3">
+<svg class="w-5 h-5 text-green-600 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+<polyline points="22,4 12,14.01 9,11.01"/>
+</svg>
+<span class="text-gray-700">
+中小企業診断士によるカスハラ対策
+</span>
+</div>
+</div>
+
+          <!-- オンラインサービス案内 -->
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="text-sm text-gray-600">
+              ※当サービスは全てWEB会議やメッセージングサービスを通じたオンラインで提供されます
+            </p>
+          </div>
+        </div>
+
+        <!-- 右カラム - 画像 -->
+<div class="order-1 lg:order-2">
+  <div class="relative w-full h-full min-h-[300px] lg:min-h-[400px]">
+    <img
+      src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg"
+      alt="ビジネス会議での握手"
+      class="w-full h-full object-cover rounded-lg shadow-lg"
+    />
+    <div class="absolute inset-0 bg-gray-900/10 rounded-lg"></div>
+  </div>
+</div>      </div>
+    </div>
+  </section>
+
+  <!-- Target Section -->
+  <section id="target" class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+          こんな企業様が対象です
+        </h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          業種・職種を問わず、幅広い中小企業様にご利用いただけます。
+          東京都内に事業所をお持ちの企業様であれば、本社所在地に関わらずご対象となります。
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <!-- 左カラム - 対象企業の説明 -->
+        <div>
+          <div class="space-y-6">
+            <div class="flex items-start space-x-4">
+              <svg class="w-6 h-6 text-gray-600 flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18l-6-3-6 3z"/>
+              </svg>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">ほぼ全業種が対象</h3>
+                <p class="text-gray-700 leading-relaxed">
+                  小売業、サービス業、製造業、IT業界、医療・介護業界、金融業界、不動産業界など、
+                  お客様と接点を持つあらゆる業種の企業様が対象となります。
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <svg class="w-6 h-6 text-gray-600 flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">中小企業が対象です</h3>
+                <p class="text-gray-700 leading-relaxed">
+                  常時雇用する従業員が300人以下の都内中小企業等が対象になります。
+                  個人事業主や士業も対象です。
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <svg class="w-6 h-6 text-gray-600 flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">都内事業所があれば対象</h3>
+                <p class="text-gray-700 leading-relaxed">
+                  本社が東京都外にある企業様でも、都内に支店・営業所・事業所等をお持ちであれば対象となります。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 p-6 bg-blue-50 rounded-lg border border-blue-200">
+            <h4 class="font-bold text-blue-900 mb-3">
+              「うちの業界には関係ない」と思われる方へ
+            </h4>
+            <p class="text-blue-800 text-sm leading-relaxed">
+              カスタマーハラスメントは、自社が被害者となるケースだけでなく、
+              無意識のうちに加害者となってしまうケースもあります。
+              どのような業界であっても、適切な対策を講じることで、
+              より良い顧客関係の構築とリスク回避が可能になります。
+            </p>
+          </div>
+        </div>
+
+        <!-- 右カラム - 画像 -->
+        <div>
+          <div class="relative">
+            <img
+              src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg"
+              alt="多様な業種の人々"
+              class="w-full h-auto object-cover rounded-lg shadow-lg"
+              style="aspect-ratio: 4/3"
+            />
+            <div class="absolute inset-0 bg-gray-900/10 rounded-lg"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Harassment Section -->
+  <section id="harassment" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+          カスタマーハラスメントとは
+        </h2>
+        <p class="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed">
+          顧客等からの不当な要求や理不尽なクレーム、暴言・暴力等の迷惑行為のことです。
+          適切な対策を講じることで、企業と従業員を守ることができます。
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center mb-16">
+        <!-- 左カラム - 説明 -->
+        <div>
+          <h3 class="text-2xl font-bold text-gray-900 mb-6">
+            なぜカスハラ対策が必要なのか
+          </h3>
+          <div class="space-y-4">
+            <p class="text-gray-700 leading-relaxed">
+              近年、カスタマーハラスメントによる企業への影響が深刻化しています。
+              従業員のメンタルヘルス悪化、離職率の増加、企業イメージの悪化など、
+              放置すると企業経営に大きなダメージを与える可能性があります。
+            </p>
+            <p class="text-gray-700 leading-relaxed">
+              一方で、適切な対策を講じることで、これらのリスクを大幅に軽減し、
+              むしろ企業価値の向上につなげることができます。
+            </p>
+          </div>
+        </div>
+
+        <!-- 右カラム - 画像 -->
+        <div>
+          <div class="relative">
+            <img
+              src="https://images.pexels.com/photos/3184431/pexels-photo-3184431.jpeg"
+              alt="カスタマーサービスの様子"
+              class="w-full h-auto object-cover rounded-lg shadow-lg"
+              style="aspect-ratio: 4/3"
+            />
+            <div class="absolute inset-0 bg-gray-900/10 rounded-lg"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- カスハラ対策のメリット -->
+      <div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">
+          カスハラ対策のメリット
+        </h3>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-200">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              企業リスクの軽減
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              適切な対策により、法的リスクや風評被害を未然に防止できます。
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-200">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              従業員の働きやすさ向上
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              職場環境の改善により、従業員のモチベーションと生産性が向上します。
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-200">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              顧客満足度の向上
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              健全な顧客関係の構築により、長期的な信頼関係を築けます。
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-200">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14,2 14,8 20,8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10,9 9,9 8,9"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              コンプライアンス強化
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              社内体制の整備により、企業の社会的信頼性が向上します。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 注意喚起 -->
+      <div class="mt-12 p-6 bg-yellow-50 rounded-lg border border-yellow-200">
+        <h4 class="font-bold text-yellow-900 mb-3">
+          重要：被害者だけでなく加害者にもなり得ます
+        </h4>
+        <p class="text-yellow-800 leading-relaxed">
+          カスタマーハラスメントは、自社が被害を受けるケースだけでなく、
+          知らず知らずのうちに自社が加害者側となってしまうケースもあります。
+          取引先への過度な要求や不適切な対応が、ハラスメントに該当する場合があります。
+          適切な対策により、両方のリスクを回避できます。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grant Section -->
+  <section id="grant" class="py-16 lg:py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12">
+        <div class="flex items-center justify-center space-x-2 mb-4">
+          <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="7"/>
+            <polyline points="8.21,13.89 7,23 12,20 17,23 15.79,13.88"/>
+          </svg>
+          <h2 class="text-3xl lg:text-4xl font-bold text-gray-900">
+            カスタマーハラスメント防止対策推進事業<br />企業向け奨励金とは
+          </h2>
+        </div>
+        <p class="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed">
+          東京都が実施する、企業のカスタマーハラスメント対策を支援するための奨励金制度です。
+          適切な対策を講じる企業に対し、その費用の一部を支援します。
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center mb-16">
+        <!-- 左カラム - 制度概要 -->
+        <div>
+          <h3 class="text-2xl font-bold text-gray-900 mb-6">
+            制度の概要
+          </h3>
+          <div class="space-y-6">
+            <div class="flex items-start space-x-4">
+              <div class="w-6 h-6 bg-gray-600 rounded-full flex-shrink-0 mt-1"></div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-2">目的</h4>
+                <p class="text-gray-700 leading-relaxed">
+                  企業におけるカスタマーハラスメント対策の推進を図り、
+                  働きやすい職場環境の整備と企業価値の向上を支援します。
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-6 h-6 bg-gray-600 rounded-full flex-shrink-0 mt-1"></div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-2">対象となる取組み</h4>
+                <p class="text-gray-700 leading-relaxed">
+                  カスハラ対策マニュアルの作成、従業員研修の実施、
+                  相談窓口の設置、防犯カメラの設置など、
+                  実効性のある対策が対象となります。
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-6 h-6 bg-gray-600 rounded-full flex-shrink-0 mt-1"></div>
+              <div>
+                <h4 class="font-bold text-gray-900 mb-2">申請要件</h4>
+                <p class="text-gray-700 leading-relaxed">
+                  都内に事業所を有する企業で、カスハラ対策に積極的に取り組む意思があることが条件です。
+                  業種・規模は問いません。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右カラム - 画像 -->
+        <div>
+          <div class="relative">
+            <img
+              src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg"
+              alt="書類作成の様子"
+              class="w-full h-auto object-cover rounded-lg shadow-lg"
+              style="aspect-ratio: 4/3"
+            />
+            <div class="absolute inset-0 bg-gray-900/10 rounded-lg"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 制度の特徴 -->
+      <div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">
+          制度の特徴
+        </h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-lg p-6 text-center shadow-sm border border-gray-200 hover:shadow-md transition-shadow duration-200">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              手厚い支援金額
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              カスハラ対策に必要な取組みに対して、実質的な支援を受けることができます。
+            </p>
+          </div>
+          <div class="bg-white rounded-lg p-6 text-center shadow-sm border border-gray-200 hover:shadow-md transition-shadow duration-200">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              継続的な募集
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              定期的に募集が行われており、計画的な申請が可能です。
+            </p>
+          </div>
+          <div class="bg-white rounded-lg p-6 text-center shadow-sm border border-gray-200 hover:shadow-md transition-shadow duration-200">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22,4 12,14.01 9,11.01"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              実用的な対策
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              実際のカスハラ対策に直結する取組みが評価されます。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 申請のポイント -->
+      <div class="mt-12 p-8 bg-blue-50 rounded-lg border border-blue-200">
+        <h3 class="text-xl font-bold text-blue-900 mb-6 text-center">
+          採択されるためのポイント
+        </h3>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <h4 class="font-bold text-blue-900 mb-3">✓ 具体的な計画</h4>
+            <p class="text-blue-800 text-sm leading-relaxed">
+              カスハラ対策の具体的な取組み内容と実施計画を明確にすることが重要です。
+            </p>
+          </div>
+          <div>
+            <h4 class="font-bold text-blue-900 mb-3">✓ 実効性の担保</h4>
+            <p class="text-blue-800 text-sm leading-relaxed">
+              対策の効果を測定する仕組みや継続的な改善計画があることが評価されます。
+            </p>
+          </div>
+          <div>
+            <h4 class="font-bold text-blue-900 mb-3">✓ 早期申請</h4>
+            <p class="text-blue-800 text-sm leading-relaxed">
+              人気が高い制度のため、早期の申請準備と迅速な手続きが採択の鍵となります。
+            </p>
+          </div>
+          <div>
+            <h4 class="font-bold text-blue-900 mb-3">✓ 専門的サポート</h4>
+            <p class="text-blue-800 text-sm leading-relaxed">
+              申請書の作成や対策の設計において、専門家の助言を得ることで採択率が向上します。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Urgency Section -->
+  <section class="py-16 bg-red-50 border-y border-red-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12">
+        <div class="flex items-center justify-center space-x-2 mb-4">
+          <svg class="w-6 h-6 text-red-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+            <line x1="12" y1="9" x2="12" y2="13"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+          <h2 class="text-2xl lg:text-3xl font-bold text-red-900">
+            緊急告知
+          </h2>
+        </div>
+        <p class="text-lg text-red-800 max-w-4xl mx-auto leading-relaxed">
+          カスタマーハラスメント防止対策推進事業企業向け奨励金は人気が高く、
+          <strong>7月分は予定よりも早く締め切られました。</strong>
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-lg p-6 border border-red-200 shadow-sm">
+          <div class="flex items-center space-x-3 mb-4">
+            <svg class="w-5 h-5 text-red-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12,6 12,12 16,14"/>
+            </svg>
+            <h3 class="font-bold text-red-900">迅速な申請が重要</h3>
+          </div>
+          <p class="text-gray-700 text-sm leading-relaxed">
+            先着1,000名で打ち切られるため、手続きを熟知した専門家と連携した早期の申請手続きが成功の鍵となります。
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 border border-red-200 shadow-sm">
+          <div class="flex items-center space-x-3 mb-4">
+            <svg class="w-5 h-5 text-red-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+            </svg>
+            <h3 class="font-bold text-red-900">競争激化の予想</h3>
+          </div>
+          <p class="text-gray-700 text-sm leading-relaxed">
+            9月以降はさらに競争が激しくなることが想定されるため、早めの対策が必要です。
+          </p>
+        </div>
+
+        <div class="bg-red-900 rounded-lg p-6 text-white">
+          <h3 class="font-bold mb-4">今すぐ行動を</h3>
+          <p class="text-red-100 text-sm leading-relaxed mb-4">
+            専門家による支援で採択確率を高めましょう。
+          </p>
+          <a
+            href="https://docs.google.com/forms/d/1TzZUX6HJYhx-uEhWegU5jxJQVLuRQg94HFYPoZbT7CE/viewform?edit_requested=true#responses"
+            class="inline-block w-full text-center px-4 py-2 bg-white text-red-900 font-medium rounded-md hover:bg-red-50 transition-colors duration-200"
+          >
+            今すぐ相談する
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strength Section -->
+  <section id="strength" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+          ハイブリッド経営サポートの強み
+        </h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          専門知識と豊富な実績を基に、カスハラ対策と奨励金申請の両面で
+          企業様を全面的にサポートいたします。
+        </p>
+      </div>
+
+      <!-- 実績数値 -->
+      <div class="grid md:grid-cols-2 gap-8 mb-16">
+        <div class="text-center p-8 bg-gray-50 rounded-lg border border-gray-200">
+          <svg class="w-8 h-8 text-gray-600 mx-auto mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+          </svg>
+          <div class="text-4xl lg:text-5xl font-bold text-gray-900 mb-2">
+            500+
+          </div>
+          <div class="text-xl font-bold text-gray-800 mb-2">
+            支援実績数
+          </div>
+          <p class="text-gray-600 text-sm">
+            多くの企業様の申請をサポート
+          </p>
+        </div>
+        <div class="text-center p-8 bg-gray-50 rounded-lg border border-gray-200">
+          <svg class="w-8 h-8 text-gray-600 mx-auto mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+          </svg>
+          <div class="text-4xl lg:text-5xl font-bold text-gray-900 mb-2">
+            75%
+          </div>
+          <div class="text-xl font-bold text-gray-800 mb-2">
+            採択率
+          </div>
+          <p class="text-gray-600 text-sm">
+            高い成功率でサポート
+          </p>
+        </div>
+      </div>
+
+      <!-- 強みの詳細 -->
+      <div class="grid lg:grid-cols-2 gap-8 lg:gap-16">
+        <div class="space-y-6">
+          <div class="flex items-start space-x-4">
+            <div class="flex-shrink-0 w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+              <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"/>
+                <polyline points="8.21,13.89 7,23 12,20 17,23 15.79,13.88"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">
+                補助金支援の専門家集団
+              </h3>
+              <p class="text-gray-700 leading-relaxed mb-4">
+                補助金活用支援会の運営母体として、豊富な実績と専門知識を持つ専門家が在籍しています。
+              </p>
+              <ul class="space-y-2">
+                <li class="flex items-center space-x-2 text-sm text-gray-600">
+                  <div class="w-1.5 h-1.5 bg-gray-400 rounded-full flex-shrink-0"></div>
+                  <span>数多くの補助金申請支援実績</span>
+                </li>
+                <li class="flex items-center space-x-2 text-sm text-gray-600">
+                  <div class="w-1.5 h-1.5 bg-gray-400 rounded-full flex-shrink-0"></div>
+                  <span>最新の制度変更に対応</span>
+                </li>
+                <li class="flex items-center space-x-2 text-sm text-gray-600">
+                  <div class="w-1.5 h-1.5 bg-gray-400 rounded-full flex-shrink-0"></div>
+                  <span>高い採択率を実現</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-6">
+          <div class="flex items-start space-x-4">
+            <div class="flex-shrink-0 w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+              <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">
+                中小企業診断士によるサポート
+              </h3>
+              <p class="text-gray-700 leading-relaxed mb-4">
+                国家資格を持つ中小企業診断士が、カスハラ対策の具体的な実施をサポートします。
+              </p>
+              <ul class="space-y-2">
+                <li class="flex items-center space-x-2 text-sm text-gray-600">
+                  <div class="w-1.5 h-1.5 bg-gray-400 rounded-full flex-shrink-0"></div>
+                  <span>企業経営の専門知識</span>
+                </li>
+                <li class="flex items-center space-x-2 text-sm text-gray-600">
+                  <div class="w-1.5 h-1.5 bg-gray-400 rounded-full flex-shrink-0"></div>
+                  <span>実践的なカスハラ対策の提案</span>
+                </li>
+                <li class="flex items-center space-x-2 text-sm text-gray-600">
+                  <div class="w-1.5 h-1.5 bg-gray-400 rounded-full flex-shrink-0"></div>
+                  <span>継続的な改善支援</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- なぜ当社を選ぶべきか -->
+<div class="grid md:grid-cols-3 gap-6">
+  <div class="text-center">
+    <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center mx-auto mb-6 mt-8">
+      <span class="text-white font-bold">1</span>
+    </div>
+    <h4 class="font-bold text-xl text-gray-900 mb-3">専門性</h4>
+    <p class="text-gray-700 text-sm leading-relaxed">
+      補助金とカスハラ対策の両方に精通した専門家がサポート
+    </p>
+  </div>
+  <div class="text-center">
+    <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center mx-auto mb-6 mt-8">
+      <span class="text-white font-bold">2</span>
+    </div>
+    <h4 class="font-bold text-xl text-gray-900 mb-3">実績</h4>
+    <p class="text-gray-700 text-sm leading-relaxed">
+      数多くの申請支援実績と高い採択率を誇る信頼性
+    </p>
+  </div>
+  <div class="text-center">
+    <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center mx-auto mb-6 mt-8">
+      <span class="text-white font-bold">3</span>
+    </div>
+    <h4 class="font-bold text-xl text-gray-900 mb-3">安心</h4>
+    <p class="text-gray-700 text-sm leading-relaxed">
+      専門家がサポートするため安心してご利用いただけます
+    </p>
+  </div>
+</div>      </div>
+    </div>
+  </section>
+
+      <!-- サポート内容 -->
+      <div class="mb-16">
+        <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">
+          サポート内容
+        </h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-200 text-center">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14,2 14,8 20,8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10,9 9,9 8,9"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              申請書作成支援
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              採択ポイントを押さえた効果的な申請書の作成をサポートします。
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-200 text-center">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              カスハラ対策マニュアル作成支援
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              企業の実情に合わせたカスタマーハラスメント対策マニュアルを作成します。
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-200 text-center">
+            <div class="flex justify-center mb-4">
+              <svg class="w-8 h-8 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22,4 12,14.01 9,11.01"/>
+              </svg>
+            </div>
+            <h4 class="font-bold text-gray-900 mb-3">
+              実践的な取組支援
+            </h4>
+            <p class="text-gray-700 text-sm leading-relaxed">
+              カスハラを防止するための具体的で実効性のある取組みをご提案・支援します。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 注意事項 -->
+      <div class="bg-yellow-50 p-6 rounded-lg border border-yellow-200">
+        <div class="flex items-start space-x-3">
+          <svg class="w-6 h-6 text-yellow-600 flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+            <line x1="12" y1="9" x2="12" y2="13"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+          <div>
+            <h4 class="font-bold text-yellow-900 mb-3">
+              お客様にご対応いただく事項
+            </h4>
+            <ul class="space-y-2 text-yellow-800 text-sm">
+              <li class="flex items-start space-x-2">
+                <span class="w-1.5 h-1.5 bg-yellow-600 rounded-full flex-shrink-0 mt-2"></span>
+                <span>JgrantsのID取得手続き</span>
+              </li>
+              <li class="flex items-start space-x-2">
+                <span class="w-1.5 h-1.5 bg-yellow-600 rounded-full flex-shrink-0 mt-2"></span>
+                <span>会社情報等の必要資料のご提供</span>
+              </li>
+              <li class="flex items-start space-x-2">
+                <span class="w-1.5 h-1.5 bg-yellow-600 rounded-full flex-shrink-0 mt-2"></span>
+                <span>申請手続き自体の実施（システムへの入力・提出）</span>
+              </li>
+            </ul>
+            <p class="mt-3 text-yellow-800 text-sm">
+              ※上記手続きについても、詳細な手順をご案内いたしますので、ご安心ください。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="mt-12 text-center">
+        <div class="bg-white p-8 rounded-lg border border-gray-200 shadow-sm max-w-2xl mx-auto">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">
+            まずは無料相談から始めませんか？
+          </h3>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            お客様の状況に合わせた最適なカスハラ対策をご提案いたします。
+            相談は無料ですので、お気軽にお問い合わせください。
+          </p>
+          <a
+            href="https://docs.google.com/forms/d/1TzZUX6HJYhx-uEhWegU5jxJQVLuRQg94HFYPoZbT7CE/viewform?edit_requested=true#responses"
+            class="inline-block px-8 py-4 bg-gray-900 text-white font-medium rounded-md hover:bg-gray-800 transition-colors duration-200"
+          >
+            無料相談を申し込む
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-16 lg:py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+          よくある質問
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed">
+          お客様からよくいただく質問をまとめました。
+          その他のご質問がございましたら、お気軽にお問い合わせください。
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+          <button onclick="toggleFAQ(0)" class="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:bg-gray-100">
+            <h3 class="font-bold text-gray-900 pr-4 leading-relaxed">
+              この奨励金はどの業種が対象ですか？
+            </h3>
+            <div class="flex-shrink-0">
+              <svg class="w-5 h-5 text-gray-600 faq-icon-plus-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <svg class="w-5 h-5 text-gray-600 faq-icon-minus-0 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer-0 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="px-6 pb-5">
+              <div class="border-t border-gray-200 pt-4">
+                <p class="text-gray-700 leading-relaxed">
+                  ほぼ全業種が対象となります。小売業、サービス業、製造業、IT業界、医療・介護業界、金融業界、不動産業界など、お客様と接点を持つあらゆる業種の企業様がご利用いただけます。詳細な対象業種については、お気軽にお問い合わせください。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+          <button onclick="toggleFAQ(1)" class="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:bg-gray-100">
+            <h3 class="font-bold text-gray-900 pr-4 leading-relaxed">
+              機材の購入などは必要ですか？
+            </h3>
+            <div class="flex-shrink-0">
+              <svg class="w-5 h-5 text-gray-600 faq-icon-plus-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <svg class="w-5 h-5 text-gray-600 faq-icon-minus-1 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer-1 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="px-6 pb-5">
+              <div class="border-t border-gray-200 pt-4">
+                <p class="text-gray-700 leading-relaxed">
+                  機材の購入を行わずに申請することも可能です。詳細はご相談ください。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+          <button onclick="toggleFAQ(2)" class="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:bg-gray-100">
+            <h3 class="font-bold text-gray-900 pr-4 leading-relaxed">
+              東京都以外の企業は対象外ですか？
+            </h3>
+            <div class="flex-shrink-0">
+              <svg class="w-5 h-5 text-gray-600 faq-icon-plus-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <svg class="w-5 h-5 text-gray-600 faq-icon-minus-2 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer-2 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="px-6 pb-5">
+              <div class="border-t border-gray-200 pt-4">
+                <p class="text-gray-700 leading-relaxed">
+                  本社が東京都外にある企業様でも、都内に事業所（支店・営業所・事業所等）があれば対象となります。都内での事業実態があることが条件となりますので、詳細はお問い合わせください。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+          <button onclick="toggleFAQ(3)" class="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:bg-gray-100">
+            <h3 class="font-bold text-gray-900 pr-4 leading-relaxed">
+              採択報酬はいくらですか？
+            </h3>
+            <div class="flex-shrink-0">
+              <svg class="w-5 h-5 text-gray-600 faq-icon-plus-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <svg class="w-5 h-5 text-gray-600 faq-icon-minus-3 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer-3 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="px-6 pb-5">
+              <div class="border-t border-gray-200 pt-4">
+                <p class="text-gray-700 leading-relaxed">
+                  採択報酬につきましては、申請する奨励金の種類や金額、お客様の状況により異なります。詳細な報酬額については、無料相談時にご説明させていただきますので、まずはお気軽にお問い合わせください。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+          <button onclick="toggleFAQ(4)" class="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:bg-gray-100">
+            <h3 class="font-bold text-gray-900 pr-4 leading-relaxed">
+              業務上カスハラは関係ないのですが...
+            </h3>
+            <div class="flex-shrink-0">
+              <svg class="w-5 h-5 text-gray-600 faq-icon-plus-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <svg class="w-5 h-5 text-gray-600 faq-icon-minus-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer-4 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="px-6 pb-5">
+              <div class="border-t border-gray-200 pt-4">
+                <p class="text-gray-700 leading-relaxed">
+                  カスタマーハラスメントには、自社が被害者になるケースと加害者になるケースがあります。どのような業界であっても、無意識のうちに取引先や顧客に対して不適切な対応をしてしまう可能性があります。カスハラ対策は、このような無意識の加害者となることを防ぐ効果的な手段でもあります。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+          <button onclick="toggleFAQ(5)" class="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:bg-gray-100">
+            <h3 class="font-bold text-gray-900 pr-4 leading-relaxed">
+              申請から結果まではどの程度の期間がかかりますか？
+            </h3>
+            <div class="flex-shrink-0">
+              <svg class="w-5 h-5 text-gray-600 faq-icon-plus-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <svg class="w-5 h-5 text-gray-600 faq-icon-minus-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer-5 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="px-6 pb-5">
+              <div class="border-t border-gray-200 pt-4">
+                <p class="text-gray-700 leading-relaxed">
+                  申請準備から申請完了まで約1-2ヶ月、申請後の審査期間は約2-3ヶ月程度が目安となります。ただし、申請内容や時期により変動する場合がありますので、詳細なスケジュールについては個別にご相談ください。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg border border-gray-200 overflow-hidden">
+          <button onclick="toggleFAQ(6)" class="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-100 transition-colors duration-200 focus:outline-none focus:bg-gray-100">
+            <h3 class="font-bold text-gray-900 pr-4 leading-relaxed">
+              不採択になった場合、再申請は可能ですか？
+            </h3>
+            <div class="flex-shrink-0">
+              <svg class="w-5 h-5 text-gray-600 faq-icon-plus-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <svg class="w-5 h-5 text-gray-600 faq-icon-minus-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </div>
+          </button>
+          <div class="faq-answer-6 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="px-6 pb-5">
+              <div class="border-t border-gray-200 pt-4">
+                <p class="text-gray-700 leading-relaxed">
+                  はい、不採択となった場合でも、次回の募集時に再申請することが可能です。不採択の理由を分析し、改善点を反映した申請書を作成することで、採択確率の向上を図ります。当社では再申請サポートも行っております。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- まだ質問がある場合のCTA -->
+      <div class="mt-12 text-center">
+        <div class="bg-gray-50 p-8 rounded-lg border border-gray-200">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">
+            その他のご質問はありませんか？
+          </h3>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            上記以外にもご不明な点がございましたら、
+            専門スタッフが丁寧にお答えいたします。
+          </p>
+          <a
+            href="https://docs.google.com/forms/d/1TzZUX6HJYhx-uEhWegU5jxJQVLuRQg94HFYPoZbT7CE/viewform?edit_requested=true#responses"
+            class="inline-block px-8 py-3 bg-gray-900 text-white font-medium rounded-md hover:bg-gray-800 transition-colors duration-200"
+          >
+            お問い合わせする
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Company Section -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+          ハイブリッド経営サポート株式会社について
+        </h2>
+      </div>
+
+      <div class="max-w-4xl mx-auto">
+        <div class="bg-gray-50 rounded-lg p-8 border border-gray-200">
+          <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">会社概要</h3>
+          
+          <div class="space-y-6">
+            <div class="grid md:grid-cols-3 gap-4 pb-4 border-b border-gray-300">
+              <div class="font-bold text-gray-900">会社名</div>
+              <div class="md:col-span-2 text-gray-700">ハイブリッド経営サポート株式会社</div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4 pb-4 border-b border-gray-300">
+              <div class="font-bold text-gray-900">認定経営革新等支援機関番号</div>
+              <div class="md:col-span-2 text-gray-700">106413028712</div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4 pb-4 border-b border-gray-300">
+              <div class="font-bold text-gray-900">所在地</div>
+              <div class="md:col-span-2 text-gray-700">東京都江東区永代二丁目23-10</div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4 pb-4 border-b border-gray-300">
+              <div class="font-bold text-gray-900">電話番号</div>
+              <div class="md:col-span-2 text-gray-700">03-4572-0128</div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4 pb-4 border-b border-gray-300">
+              <div class="font-bold text-gray-900">代表取締役</div>
+              <div class="md:col-span-2 text-gray-700">小野田直人</div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4 pb-4 border-b border-gray-300">
+              <div class="font-bold text-gray-900">事業内容</div>
+              <div class="md:col-span-2 text-gray-700">
+                補助金申請支援、経営革新計画策定支援、売上利益拡大コンサルティングなどの経営コンサルティングサービスなど
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4">
+              <div class="font-bold text-gray-900">設立年月</div>
+              <div class="md:col-span-2 text-gray-700">2018年1月4日</div>
+            </div>
+          </div>
+
+          <div class="mt-8 text-center">
+            <a
+              href="https://hksllc.co.jp/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center space-x-2 px-6 py-3 bg-gray-900 text-white font-medium rounded-md hover:bg-gray-800 transition-colors duration-200"
+            >
+              <span>トップページへ</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15,3 21,3 21,9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 免責事項 -->
+        <div class="mt-8 p-6 bg-yellow-50 rounded-lg border border-yellow-200">
+          <p class="text-yellow-800 text-sm leading-relaxed">
+            <strong>【ご注意事項】</strong><br />
+            ※当サイトに掲載されている情報は、作成時点のものです。制度の詳細や申請要件等は変更される場合がありますので、
+            最新の情報については東京都の公式サイト等でご確認ください。<br />
+            ※申請支援の結果について保証するものではありません。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    function toggleMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+      const closeIcon = document.getElementById('close-icon');
+      
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.classList.add('hidden');
+        closeIcon.classList.remove('hidden');
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      }
+    }
+
+    function closeMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+      const closeIcon = document.getElementById('close-icon');
+      
+      mobileMenu.classList.add('hidden');
+      menuIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+
+    function toggleFAQ(index) {
+      const answer = document.querySelector(`.faq-answer-${index}`);
+      const plusIcon = document.querySelector(`.faq-icon-plus-${index}`);
+      const minusIcon = document.querySelector(`.faq-icon-minus-${index}`);
+      
+      if (answer.classList.contains('max-h-0')) {
+        answer.classList.remove('max-h-0', 'opacity-0');
+        answer.classList.add('max-h-96', 'opacity-100');
+        plusIcon.classList.add('hidden');
+        minusIcon.classList.remove('hidden');
+      } else {
+        answer.classList.add('max-h-0', 'opacity-0');
+        answer.classList.remove('max-h-96', 'opacity-100');
+        plusIcon.classList.remove('hidden');
+        minusIcon.classList.add('hidden');
+      }
+    }
+
+    // スムーススクロール
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const headerHeight = 64; // header height
+          const elementPosition = target.offsetTop;
+          const offsetPosition = elementPosition - headerHeight;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
